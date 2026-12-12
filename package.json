@@ -1,0 +1,11 @@
+{
+  "name": "pb-modpacks",
+  "version": "1.0.0",
+  "description": "Official PETABLOCKS modpack distribution stream & PETABYTE.live Forge 1.20.1 packaging pipeline.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node petabyte-live/scripts/build.mjs",
+    "test": "node --check petabyte-live/scripts/build.mjs && node petabyte-live/scripts/build.mjs --check"
+  }
+}
