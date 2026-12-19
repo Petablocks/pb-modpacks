@@ -5,7 +5,7 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.259",
-  "mrpackUrl": "https://github.com/Petablocks/pb-launcher/releases/latest/download/PETABLOCKS-Season-2-0.26.12.mrpack",
+  "mrpackUrl": "https://github.com/Petablocks/pb-modpacks/releases/download/s2-v0.26.12/PETABLOCKS-Season-2-0.26.12.mrpack",
   "mrpackSha256": "0fa16cc6e11827c426719982ca0776dc061ef908478a857d1c27316f36e15d52",
   "mrpackSize": 7512421,
   "mods": [
