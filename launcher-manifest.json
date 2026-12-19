@@ -1,11 +1,11 @@
 {
   "formatVersion": 2,
-  "version": "0.27.0",
+  "version": "0.27.1",
   "name": "PETABLOCKS Season 2",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.259",
-  "mrpackUrl": "https://github.com/Petablocks/pb-modpacks/releases/download/s2-v0.26.12/PETABLOCKS-Season-2-0.26.12.mrpack",
+  "mrpackUrl": "https://github.com/Petablocks/pb-modpacks/releases/download/s2-v0.27.1/PETABLOCKS-Season-2-0.27.1.mrpack",
   "mrpackSha256": "0fa16cc6e11827c426719982ca0776dc061ef908478a857d1c27316f36e15d52",
   "mrpackSize": 7512421,
   "mods": [
@@ -1676,18 +1676,6 @@
       "optional": false,
       "default": true,
       "notes": "In-world multimedia displays & projectors. Requires CreativeCore and WaterMedia 3.x."
-    },
-    {
-      "slug": "watermedia-platform-extension",
-      "path": "mods/watermedia_platform_extension-3.0.0-beta.7.jar",
-      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/Vg5ofKQp/watermedia_platform_extension-3.0.0-beta.7.jar",
-      "sha1": "0cc9e1d73184df3936023c75bd63dde67920271b",
-      "sha512": "68de69e2b6e627db46b8040f892e6e37f23effc9f20bf24272e75fd224785d8b54448362a15e7b98efaebcfc12058d49d8984ad00f83a8f90f3e22512265d46a",
-      "size": 248824,
-      "category": "dependency",
-      "optional": false,
-      "default": true,
-      "notes": "Platform/YouTube extension for WaterMedia 3.x."
     },
     {
       "slug": "watermedia",

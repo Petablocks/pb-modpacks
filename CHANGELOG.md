@@ -5,6 +5,10 @@ All notable changes to the PETABLOCKS Modpack Distribution Stream (`pb-modpacks`
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.27.1] - 2026-12-19
+### Fixed
+- **Season 2 (`petablocks-s2`)**: Removed obsolete `watermedia_platform_extension-3.0.0-beta.7.jar` which caused a `NoClassDefFoundError: org/watermedia/api/platform/IPlatform` crash with WaterMedia `3.0.4` (and triggered a secondary `rechiseled` null keybinding crash on tick 1).
+
 ## [0.27.0] - 2026-12-19
 ### Changed
 - **Season 2 (`petablocks-s2`)**: Upgraded `waterframes` to `NEOFORGE-mc1.21.1-v3.0.0-alpha.2`, `watermedia` to `3.0.4`, and `watermedia-platform-extension` to `3.0.0-beta.7` to resolve broken YouTube playback.
