@@ -1,6 +1,6 @@
 {
   "formatVersion": 2,
-  "version": "0.27.0-beta.1",
+  "version": "0.27.0",
   "name": "PETABLOCKS Season 2",
   "minecraft": "1.21.1",
   "loader": "neoforge",
